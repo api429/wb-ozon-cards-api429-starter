@@ -1,5 +1,17 @@
 # Wildberries & Ozon Product Cards Starter for API429 (`wb-ozon-cards-api429-starter`)
 
+## Try it offline
+
+Check the product card batch planner with its built-in sample products.
+
+```sh
+python3 -B wb_ozon_cards_starter.py --self-check
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/blog/wb-ozon-marketplace-cards-api-generation?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=quickstart)
+
 **Генерация карточек товаров, фото в едином стиле и ответов на отзывы для Wildberries и Ozon через API429**
 **Zero-dependency Python 3.10+ starter for Wildberries & Ozon SKU copy, Nano Banana 3 product photography, review replies, and exact unit-economics math on API429.**
 
@@ -14,13 +26,13 @@ Self-contained stdlib-only reference pack for marketplace sellers, catalog agenc
 
 ## Canonical Guides & API References
 
-- **Генерация карточек товаров WB и Ozon через API:** [https://api429.com/blog/wb-ozon-marketplace-cards-api-generation](https://api429.com/blog/wb-ozon-marketplace-cards-api-generation)
-- **Фото товаров в едином стиле через API (Consistent Style):** [https://api429.com/blog/product-photo-consistent-style-api](https://api429.com/blog/product-photo-consistent-style-api)
-- **Анализ отзывов и ответы покупателям WB и Ozon через API:** [https://api429.com/blog/wb-ozon-reviews-analysis-api](https://api429.com/blog/wb-ozon-reviews-analysis-api)
-- **Nano Banana API (Nano Banana 3 & Nano Banana 2):** [https://api429.com/nano-banana-api](https://api429.com/nano-banana-api)
-- **Image Generation API Hub:** [https://api429.com/image-api](https://api429.com/image-api)
-- **Live Model Catalog:** [https://api429.com/models](https://api429.com/models)
-- **Pricing Overview:** [https://api429.com/pricing](https://api429.com/pricing)
+- **Генерация карточек товаров WB и Ozon через API:** [https://api429.com/blog/wb-ozon-marketplace-cards-api-generation](https://api429.com/blog/wb-ozon-marketplace-cards-api-generation?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Фото товаров в едином стиле через API (Consistent Style):** [https://api429.com/blog/product-photo-consistent-style-api](https://api429.com/blog/product-photo-consistent-style-api?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Анализ отзывов и ответы покупателям WB и Ozon через API:** [https://api429.com/blog/wb-ozon-reviews-analysis-api](https://api429.com/blog/wb-ozon-reviews-analysis-api?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Nano Banana API (Nano Banana 3 & Nano Banana 2):** [https://api429.com/nano-banana-api](https://api429.com/nano-banana-api?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Image Generation API Hub:** [https://api429.com/image-api](https://api429.com/image-api?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Live Model Catalog:** [https://api429.com/models](https://api429.com/models?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
+- **Pricing Overview:** [https://api429.com/pricing](https://api429.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wb-ozon-cards-api429-starter&utm_content=guide)
 
 ---
 
