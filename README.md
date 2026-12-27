@@ -51,8 +51,8 @@ Self-contained stdlib-only reference pack for marketplace sellers, catalog agenc
 | `gemini-nano-banana-3` *(default)* | **Nano Banana 3** | **$0.01008** | **$0.01512** | **$0.0339** | **$0.10206** |
 | `gemini-3.1-flash-image` | **Nano Banana 2** | **$0.0201** | **$0.0303** | **$0.0453** | — |
 
-> **Условия оплаты и тест / Payment & Test Balance:** Оплата картой российского банка в личном кабинете, счёт для юрлиц с закрывающими документами, пополнение в USDT и TON, а также **тест $10 на баланс** за подписку на Telegram-канал через бота [@api429bonus_bot](https://t.me/api429bonus_bot).
-> Russian bank card in the client dashboard, B2B bank transfer invoice with closing accounting documents, USDT and TON top-ups, and a **$10 test balance** via [@api429bonus_bot](https://t.me/api429bonus_bot).
+> **Условия оплаты и тест / Payment & Test Balance:** Оплата картой российского банка в личном кабинете, счёт для юрлиц с закрывающими документами, пополнение в USDT и TON, а также **приветственный бонус $10**: $3 за подтверждение Discord в личном кабинете или подписку на Telegram-канал и $7 после пополнения от $5. Бот: [@api429bonus_bot](https://t.me/api429bonus_bot).
+> Russian bank card in the client dashboard, B2B bank transfer invoice with closing accounting documents, USDT and TON top-ups, and a **$10 welcome credit**: $3 for confirming your Discord account in the dashboard or subscribing to our Telegram channel and $7 after a top-up of $5 or more. Bot: [@api429bonus_bot](https://t.me/api429bonus_bot).
 
 ---
 
